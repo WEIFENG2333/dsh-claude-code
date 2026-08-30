@@ -44,7 +44,7 @@ dsh --profile headless '检查这个项目并修复测试失败'
 
 ## 注意事项
 
-- 安装或升级插件后需要重启 DSH。
+- 安装或升级插件后需要重启 DSH 才能生效。
 - Claude Code 的权限选择界面没有复刻，实际权限仍由 DSH 管理。
 - DesignSync 等少数云端功能使用本地替代实现；RemoteTrigger 需要本机已登录 Claude Code。
 - 工具名称、顺序、描述和参数 schema 与当前捕获基准一致；操作系统和 provider 产生的输出可能不同。
